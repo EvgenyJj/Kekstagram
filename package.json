@@ -1,0 +1,21 @@
+{
+  "name": "kekstagram",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Личный проект «Кекстаграм» от HTML Academy",
+  "engines": {
+    "node": "^24.11"
+  },
+  "devDependencies": {
+    "browser-sync": "3.0.4",
+    "eslint": "10.4.1",
+    "eslint-config-htmlacademy": "11.0.0"
+  },
+  "license": "MIT",
+  "dependencies": {},
+  "scripts": {
+    "start": "browser-sync start --server --no-ui --files \"js/**/*.js\"",
+    "lint": "eslint js/"
+  }
+}
